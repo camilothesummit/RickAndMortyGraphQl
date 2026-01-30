@@ -1,0 +1,19 @@
+type Character {
+  id: ID
+  name: String
+  status: String
+  species: String
+  type: String
+  gender: String
+  image: String
+  created: String
+}
+
+type Characters {
+  results: [Character]
+}
+
+type Query {
+  character(id: ID!): Character
+  characters(page: Int): Characters
+}

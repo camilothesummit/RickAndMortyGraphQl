@@ -1,0 +1,11 @@
+targets:
+  $default:
+    builders:
+      graphql_codegen:
+        options:
+          addTypenameProvider: true
+          outputDirectory: __generated__ 
+          generateVarsCreateFactories: true
+          scalars:
+            ID:
+              type: String
