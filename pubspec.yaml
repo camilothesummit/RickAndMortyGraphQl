@@ -34,10 +34,13 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
-  graphql_flutter: ^5.2.1
-  flutter_riverpod: ^3.2.0
-  dio: ^5.9.1
-  dart_mappable: ^4.6.1
+  ferry: ^0.16.1+2
+  ferry_flutter: ^0.9.1+1
+  gql_http_link: ^1.2.0
+  get_it: ^9.2.0
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  
 
 dev_dependencies:
   flutter_test:
@@ -49,9 +52,8 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
-  graphql_codegen: ^3.0.1
   build_runner: ^2.10.5
-  dart_mappable_builder: ^4.6.1
+  ferry_generator: ^0.12.0+3
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
