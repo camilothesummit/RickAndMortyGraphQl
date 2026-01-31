@@ -1,11 +1,11 @@
 targets:
   $default:
     builders:
-      graphql_codegen:
+      ferry_generator|graphql_builder:
+        enabled: true
         options:
-          addTypenameProvider: true
-          outputDirectory: __generated__ 
-          generateVarsCreateFactories: true
-          scalars:
-            ID:
-              type: String
+          schema: rick_and_morty_graphql|lib/schemas/schema.graphql
+      ferry_generator|serializer_builder:
+        enabled: true
+        options:
+          schema: rick_and_morty_graphql|lib/schemas/schema.graphql
